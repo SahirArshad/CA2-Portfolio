@@ -1,0 +1,87 @@
+<!--
+  index.html
+  Student Portfolio - Home Page
+  Student Name: Sahir Arshad
+  Section: D
+  Roll No: 22
+  Course: B.Tech AIML
+  College: KIET, Ghaziabad
+  Comments: Home page with hero, nav and summary card. Uses flexbox and float where required.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home - Sahir Arshad</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html">Sahir Arshad</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1 class="hero-title">Hi, I'm <span class="accent">Sahir Arshad</span></h1>
+        <p class="hero-sub">B.Tech AIML Student at KIET, Ghaziabad — passionate about AI, web development & problem solving.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="about.html">About Me</a>
+          <a class="btn outline" href="skills.html">Skills & Projects</a>
+        </div>
+      </div>
+
+      <aside class="hero-right card">
+        <div class="quick-info">
+          <div class="info-row"><strong>Roll:</strong> 22</div>
+          <div class="info-row"><strong>Section:</strong> D</div>
+          <div class="info-row"><strong>Course:</strong> B.Tech AIML</div>
+          <div class="info-row"><strong>College:</strong> KIET</div>
+          <div class="info-row"><strong>Location:</strong> Ghaziabad</div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="container features">
+      <div class="feature" style="float:left; width:48%;">
+        <h2>Recent Project</h2>
+        <p>A responsive portfolio website using semantic HTML and modern CSS (Flexbox + a small float example).</p>
+      </div>
+
+      <div class="feature" style="float:right; width:48%;">
+        <h2>Goal</h2>
+        <p>To learn practical AI techniques and build real-world ML projects while sharpening web skills.</p>
+      </div>
+      <div style="clear:both;"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Sahir Arshad — KIET, Ghaziabad</p>
+      <p class="small">Made with ❤️ using HTML & CSS</p>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+// Mobile nav toggle
+const btn = document.querySelector('.nav-toggle');
+const nav = document.getElementById('main-nav');
+btn.addEventListener('click', ()=>{ nav.classList.toggle('open'); });
+</script>
+</body>
+</html>

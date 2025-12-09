@@ -1,0 +1,68 @@
+<!--
+  skills.html
+  Student Portfolio - Skills & Projects Page
+  Comments: Contains at least 3 cards aligned using Flexbox. Each card has background color and border.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skills & Projects - Sahir Arshad</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html">Sahir Arshad</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="skills-section">
+      <h1>Skills & Projects</h1>
+      <p class="muted">A short collection of skills and small projects. Cards below are aligned using Flexbox.</p>
+
+      <div class="cards">
+        <article class="card card-blue">
+          <h3>Web Development</h3>
+          <p>Responsive layouts using semantic HTML, Flexbox and modern CSS patterns.</p>
+        </article>
+
+        <article class="card card-green">
+          <h3>Programming (C / Python)</h3>
+          <p>Core programming concepts, problem solving, data structures and basic scripting.</p>
+        </article>
+
+        <article class="card card-yellow">
+          <h3>Mini ML Experiments</h3>
+          <p>Small experiments with datasets and simple models — data cleaning, visualization and testing.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-skills"></span> Sahir Arshad</p>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('year-skills').textContent = new Date().getFullYear();
+const btn = document.querySelector('.nav-toggle');
+const nav = document.getElementById('main-nav');
+btn.addEventListener('click', ()=>{ nav.classList.toggle('open'); });
+</script>
+</body>
+</html>

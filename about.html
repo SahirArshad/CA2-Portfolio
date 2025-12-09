@@ -1,0 +1,57 @@
+<!--
+  about.html
+  Student Portfolio - About Me Page
+  Comments: Uses a CSS avatar (no external image). The avatar is floated so the paragraph flows around it (assignment requirement).
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About - Sahir Arshad</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html">Sahir Arshad</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-section">
+      <div class="avatar avatar-large">SA</div>
+
+      <h1>About Me</h1>
+      <p>I am <strong>Sahir Arshad</strong>, currently pursuing B.Tech in AIML at <strong>KIET, Ghaziabad</strong>. I enjoy learning algorithms, building small projects and exploring machine learning concepts.</p>
+      <p>Over the last semesters, I've worked on web projects using HTML/CSS and have practiced programming in C and Python. I like to convert concepts into practical projects — from simple ToDo apps to small ML experiments.</p>
+      <p>I'm a strong believer in continuous learning: reading technical blogs, solving problems on coding platforms, and contributing to small open-source efforts whenever possible.</p>
+      <p>Outside of coding, I like to read, learn about AI ethics, and experiment with datasets to understand model behavior.</p>
+
+      <div style="clear:both;"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-about"></span> Sahir Arshad — KIET</p>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('year-about').textContent = new Date().getFullYear();
+const btn = document.querySelector('.nav-toggle');
+const nav = document.getElementById('main-nav');
+btn.addEventListener('click', ()=>{ nav.classList.toggle('open'); });
+</script>
+</body>
+</html>
